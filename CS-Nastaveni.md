@@ -1,6 +1,6 @@
 # Nastavení
 
-Všechna desetinná pole přijímají desetinnou čárku i tečku. Hodnoty níže jsou výchozí profil aplikace, nikoli univerzální hodnoty pro každý stroj a materiál.
+Všechna desetinná pole přijímají desetinnou čárku i tečku. Hodnota se použije po opuštění pole nebo stisknutí Enteru. Tlačítka `−` a `+` napravo od každého číselného pole ji mění krokem odpovídajícím dané veličině a nepřekročí povolený rozsah. Hodnoty níže jsou výchozí profil aplikace, nikoli univerzální hodnoty pro každý stroj a materiál.
 
 ## Obecná nastavení
 
