@@ -14,7 +14,7 @@ Volba **horní**, **spodní** nebo **obě** určuje zahrnuté měděné a souvis
 
 ## 4. Ruční rozmístění
 
-Načtené desky se zobrazí na odkládací ploše napravo od stroje. Přetáhněte je dovnitř panelu. Levým tažením z prázdné plochy vytvoříte výběrový obdélník; zasažené desky se zvýrazní a tažením jedné z nich přesunete celou skupinu. Ctrl přidává nebo odebírá jednotlivé desky. Pravé tlačítko ukáže název desky a její vrstvy, Delete odstraní výběr.
+Načtené desky se zobrazí na odkládací ploše napravo od stroje. Přetáhněte je dovnitř panelu. Levým tažením z prázdné plochy vytvoříte výběrový obdélník; zasažené desky se zvýrazní a tažením jedné z nich přesunete celou skupinu. Ctrl přidává nebo odebírá jednotlivé desky. Tlačítka Zpět a Dopředu nebo Ctrl+Z a Ctrl+Y procházejí až 100 ručních přesunů; skupinový přesun je jeden krok a nový přesun po návratu odstraní původní větev Dopředu. Import, panelizace, změna pracovní plochy, smazání nebo duplikování desky historii vyčistí. Pravé tlačítko ukáže název desky a její vrstvy, Delete odstraní výběr. Během obrábění Wegstr, čekání na výměnu nástroje nebo ručního pohybu stroje nelze desky táhnout ani použít historii.
 
 ## 5. Automatická panelizace
 

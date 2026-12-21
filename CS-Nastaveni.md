@@ -1,6 +1,6 @@
 # Nastavení
 
-Všechna desetinná pole přijímají desetinnou čárku i tečku. Hodnota se použije po opuštění pole nebo stisknutí Enteru. Tlačítka `−` a `+` napravo od každého číselného pole ji mění krokem odpovídajícím dané veličině a nepřekročí povolený rozsah. Hodnoty níže jsou výchozí profil aplikace, nikoli univerzální hodnoty pro každý stroj a materiál.
+Všechna desetinná pole přijímají desetinnou čárku i tečku. Hodnota se použije po opuštění pole nebo stisknutí Enteru. Tlačítka `−` a `+` napravo od každého číselného pole ji mění krokem odpovídajícím dané veličině a nepřekročí povolený rozsah. Velikost okna lze měnit tažením za okraj nebo maximalizací; pole šířky a výšky pracovní plochy mají prostor pro ruční zadání hodnoty i tlačítka. Hodnoty níže jsou výchozí profil aplikace, nikoli univerzální hodnoty pro každý stroj a materiál.
 
 ## Obecná nastavení
 

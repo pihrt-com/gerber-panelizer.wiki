@@ -1,6 +1,6 @@
 # Settings reference
 
-Every decimal field accepts a decimal comma or decimal point. A value is applied after leaving the field or pressing Enter. The `−` and `+` buttons to the right of every numeric field change it by a step suited to that setting and do not exceed its permitted range. The values below are application defaults, not universal values for every machine, tool, or material.
+Every decimal field accepts a decimal comma or decimal point. A value is applied after leaving the field or pressing Enter. The `−` and `+` buttons to the right of every numeric field change it by a step suited to that setting and do not exceed its permitted range. The window can be resized from its edges or maximized, and the work-area width and height editors leave room for both typed values and buttons. The values below are application defaults, not universal values for every machine, tool, or material.
 
 ## General settings
 

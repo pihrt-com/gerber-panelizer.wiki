@@ -14,7 +14,7 @@ Select **Top**, **Bottom**, or **Both** to choose copper and related layers. Bot
 
 ## 4. Manual placement
 
-Imported boards appear in staging to the right of the machine. Drag them into the panel. Left-drag from empty space to draw a selection rectangle; intersecting boards are highlighted and dragging any selected board moves the complete group. Ctrl adds or removes individual boards. Right-click displays the board name and layers, and Delete removes the selection.
+Imported boards appear in staging to the right of the machine. Drag them into the panel. Left-drag from empty space to draw a selection rectangle; intersecting boards are highlighted and dragging any selected board moves the complete group. Ctrl adds or removes individual boards. The Undo and Redo buttons, or Ctrl+Z and Ctrl+Y, walk through up to 100 manual moves; a group drag is one step, and a new move after Undo discards the old Redo branch. Importing, panelizing, changing the work area, deleting, or duplicating a board clears move history. Right-click displays the board name and layers, and Delete removes the selection. Board dragging and history commands are disabled during Wegstr machining, a tool-change wait, or manual machine movement.
 
 ## 5. Automatic panelization
 
